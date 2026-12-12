@@ -8,4 +8,3 @@ class Solution:
             if nums[j] != 0:
                 nums[j],nums[i] = nums[i], nums[j]
                 i += 1
-        return i+1
