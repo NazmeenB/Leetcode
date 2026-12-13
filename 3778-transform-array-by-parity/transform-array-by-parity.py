@@ -6,7 +6,7 @@ class Solution:
                 nums[i] = 0
             else:
                 nums[i] = 1
-
+        
         i = 0
         j = len(nums) - 1
 
