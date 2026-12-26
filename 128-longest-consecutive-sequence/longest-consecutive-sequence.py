@@ -5,8 +5,8 @@ class Solution:
 
         for num in numSet:
             if num - 1 not in numSet:
-                cnt = 1
                 x = num
+                cnt = 1
 
                 while x + 1 in numSet:
                     x += 1
